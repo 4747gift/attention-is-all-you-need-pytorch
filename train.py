@@ -254,7 +254,7 @@ def main():
 
     if not opt.output_dir:
         print('No experiment result will be saved.')
-        raise
+        raise ValueError("Please specify output_dir.")
 
     if not os.path.exists(opt.output_dir):
         os.makedirs(opt.output_dir)
